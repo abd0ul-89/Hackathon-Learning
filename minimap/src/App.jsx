@@ -1,4 +1,4 @@
-import { MyGraph } from "./MyGraph.jsx"
+import { MyGraph } from "./TabiyaGraph.jsx"
 import Search from "./search.jsx"
 
 function App (){
